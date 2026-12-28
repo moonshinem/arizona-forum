@@ -5,9 +5,13 @@
 **Строго типизированный TypeScript-клиент для парсинга и работы с форумом Arizona RP.**  
 Получайте темы, разделы, сообщения и профили пользователей в виде удобных JS-объектов.
 
-![Node.js](https://shields.io)
-![TypeScript](https://shields.io)
-![Zero Dependencies](https://shields.io)
+<p align="center">
+    <img src="https://img.shields.io/badge/Node.js-22.13+-339933?style=flat-square&logo=node.js&logoColor=white"/>
+    <img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript"/>
+    <img src="https://img.shields.io/badge/Cheerio-1.x-E88E3C?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Axios-1.x-5A29E4?style=flat-square&logo=axios&logoColor=white"/>
+    <img src="https://img.shields.io/badge/tsx-4.x-3178C6?style=flat-square"/>
+</p>
 
 </div>
 
