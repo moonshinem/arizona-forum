@@ -1,7 +1,6 @@
 {
   "name": "arizona-forum",
   "version": "0.1.0",
-  "private": true,
   "description": "Typed client and HTML parsers for public Arizona RP forum pages",
   "type": "module",
   "exports": "./dist/index.js",
